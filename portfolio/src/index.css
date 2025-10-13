@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-gradient-to-br from-[#FFF8E7] via-[#FFFBF0] to-[#FFF5E1];
+  }
+}
+
+@layer utilities {
+  .text-gradient-gold {
+    @apply bg-gradient-to-r from-[#D4AF37] via-[#FFD700] to-[#F4C542] bg-clip-text text-transparent;
+  }
+
+  .bg-gradient-gold {
+    @apply bg-gradient-to-br from-[#D4AF37] via-[#FFD700] to-[#F4C542];
+  }
+
+  .card-shadow {
+    box-shadow: 0 10px 40px rgba(212, 175, 55, 0.15),
+                0 0 20px rgba(255, 215, 0, 0.1);
+  }
+
+  .card-shadow-hover {
+    box-shadow: 0 20px 60px rgba(212, 175, 55, 0.25),
+                0 0 30px rgba(255, 215, 0, 0.2);
+  }
+
+  .glow-gold {
+    filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.3));
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(255, 215, 0, 0.6);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
